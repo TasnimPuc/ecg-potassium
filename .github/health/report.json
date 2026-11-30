@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/ecg-potassium",
     "url": "https://github.com/TasnimPuc/ecg-potassium",
-    "generated": "2026-11-27T11:54Z",
+    "generated": "2026-11-30T04:42Z",
     "window_days": 90,
     "description": "Estimating serum potassium and detecting hyperkalemia from the raw 12-lead ECG (1D ResNet, MIMIC-IV-ECG + MIMIC-IV labs) with population Grad-CAM. Code only",
     "topics": [
@@ -25,13 +25,13 @@
     "fork": false,
     "language": "Jupyter Notebook",
     "license": "MIT",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "created": "2026-11-26T04:13:16Z",
-    "pushed": "2026-11-27T11:54:21Z",
-    "days_since_push": 0.0,
-    "commits_window": 4,
-    "commits_year": 4,
+    "pushed": "2026-11-27T11:54:57Z",
+    "days_since_push": 2.7,
+    "commits_window": 5,
+    "commits_year": 5,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -62,8 +62,8 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 3,
-    "ci_success_rate": 0.0,
+    "ci_runs": 5,
+    "ci_success_rate": 0.2,
     "releases": 0,
     "last_release": null,
     "days_since_release": null,
@@ -71,11 +71,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 46,
+    "score": 48,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 18.4,
+        "score": 19.0,
         "max": 25
       },
       "community": {
@@ -87,7 +87,7 @@
         "max": 20
       },
       "ci": {
-        "score": 6.0,
+        "score": 7.2,
         "max": 15
       },
       "releases": {
@@ -102,7 +102,7 @@
     "findings": [
       {
         "severity": "medium",
-        "text": "CI success rate on default branch only 0%."
+        "text": "CI success rate on default branch only 20%."
       },
       {
         "severity": "low",
