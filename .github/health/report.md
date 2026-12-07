@@ -1,21 +1,21 @@
 # Repo health: [TasnimPuc/ecg-potassium](https://github.com/TasnimPuc/ecg-potassium)
 
-**Score 48/100 · grade D**  
-![health](https://img.shields.io/badge/health-48%2F100-orange)  
-_2026-11-30T04:42Z · window 90 days · 21 API calls_
+**Score 50/100 · grade D**  
+![health](https://img.shields.io/badge/health-50%2F100-orange)  
+_2026-12-07T04:40Z · window 90 days · 21 API calls_
 
 | Area | Score | |
 |---|---:|---|
-| Activity | 19/25 | `████████░░` |
+| Activity | 19.6/25 | `████████░░` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 10/20 | `█████░░░░░` |
-| CI & dependency updates | 7.2/15 | `█████░░░░░` |
+| CI & dependency updates | 8/15 | `█████░░░░░` |
 | Releases | 0/10 | `░░░░░░░░░░` |
 | Bus factor | 2/10 | `██░░░░░░░░` |
 
 ## Findings
 
-- 🟠 CI success rate on default branch only 20%.
+- 🟠 CI success rate on default branch only 33%.
 - 🟡 Missing contributing.
 - 🟡 Missing code of conduct.
 - 🟡 Missing issue template.
@@ -30,8 +30,8 @@ _2026-11-30T04:42Z · window 90 days · 21 API calls_
 |---|---|
 | Stars / forks | 1 / 0 |
 | Language · licence | Jupyter Notebook · MIT |
-| Days since last push | 2.7 |
-| Commits (90 d / 365 d) | 5 / 5 |
+| Days since last push | 7.0 |
+| Commits (90 d / 365 d) | 6 / 6 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -39,7 +39,7 @@ _2026-11-30T04:42Z · window 90 days · 21 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 0 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 5 runs) | 2 · 20% |
+| Workflows · CI success (last 6 runs) | 2 · 33% |
 | Dependency bot | — |
 | Releases · last · median gap | 0 · — · — |
 
